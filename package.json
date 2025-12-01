@@ -2,6 +2,12 @@
   "name": "yui-portfolio",
   "version": "0.1.0",
   "private": true,
+  "cacheDirectories": [
+    ".next/cache"
+  ],
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -9,9 +15,12 @@
     "heroku-postbuild": "npm run build"
   },
   "dependencies": {
-    "next": "10.0.9",
-    "react": "17.0.2",
-    "react-dom": "17.0.2",
-    "sass": "^1.32.8"
+    "aos": "^2.3.4",
+    "next": "15.3.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-ga": "^3.3.0",
+    "sass": "^1.32.8",
+    "postcss": "8.4.31"
   }
 }
