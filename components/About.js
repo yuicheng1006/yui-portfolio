@@ -9,7 +9,7 @@ const About = ({ showMenu }) => {
   // console.log('showMenu',showMenu);
   return (
     <>
-      <div id="About" className={showMenu ? "open" : "close"} ref={removeClass}>
+      <div id="About" className={showMenu ? 'open' : 'close'} ref={removeClass}>
         <div className="container">
           <div className="about-content-wrap">
             <table>
@@ -20,21 +20,18 @@ const About = ({ showMenu }) => {
                   <td>
                     鄭盈瑜　　Yui Cheng
                     <br />
-                    前端工程師 Front-end engineer / Social Media Editor
+                    前端工程師 Front-End Developer
                     <br />
                     文藻外語大學 wzu
                     <br />
                     <a href="https://github.com/" target="_blank">
-                      {" "}
+                      {' '}
                       GitHub
-                    </a>{" "}
-                    /{" "}
-                    <a
-                      href="https://www.cakeresume.com/yuice18"
-                      target="_blank"
-                    >
-                      {" "}
-                      CakeResume
+                    </a>{' '}
+                    /{' '}
+                    <a href="https://www.cake.me/yuice18" target="_blank">
+                      {' '}
+                      Cake
                     </a>
                   </td>
                 </tr>
@@ -45,11 +42,13 @@ const About = ({ showMenu }) => {
                 <tr>
                   <td>SKILL</td>
                   <td>
-                    React / vue
+                    Next.js / Material UI / Shadcn UI
                     <br />
-                    Ai / XD / CorelDRAW / PTT
+                    React.js / Vue.js
                     <br />
-                    Buzz Marketing
+                    TypeScript
+                    <br />
+                    HTML / CSS / JavaScript
                   </td>
                 </tr>
               </tbody>
